@@ -1,0 +1,34 @@
+# Build directories
+build/
+bin/
+obj/
+*.exe
+*.o
+*.lib
+*.dll
+*.pdb
+
+# IDE / OS files
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# Npcap SDK (should not be version controlled due to size / licensing)
+npcap-sdk/
+
+# Data files (these are large and updated often, users should download them)
+# Note: we are ignoring the real files, but we can commit the placeholders if we want.
+# data/disconnect.json
+# data/easylist.txt
+
+# PCAP files
+*.pcap
+*.pcapng
+
+# Generated reports
+report.html
+*.html

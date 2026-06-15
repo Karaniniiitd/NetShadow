@@ -1,0 +1,35 @@
+{
+  "categories": {
+    "Advertising": [
+      {
+        "Google": {
+          "doubleclick.net": [
+            "http://doubleclick.net/",
+            "http://ad.doubleclick.net/"
+          ]
+        }
+      }
+    ],
+    "Analytics": [
+      {
+        "Google": {
+          "google-analytics.com": [
+            "http://google-analytics.com/",
+            "http://ssl.google-analytics.com/"
+          ]
+        }
+      }
+    ],
+    "Social": [
+      {
+        "Facebook": {
+          "facebook.net": [
+            "http://facebook.net/"
+          ]
+        }
+      }
+    ],
+    "Disconnect": [],
+    "Content": []
+  }
+}

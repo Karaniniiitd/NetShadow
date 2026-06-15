@@ -1,0 +1,5 @@
+! Title: EasyList placeholder
+! Description: User needs to download the full version
+[Adblock Plus 2.0]
+||ads.example.com^
+||tracking.example.com^
